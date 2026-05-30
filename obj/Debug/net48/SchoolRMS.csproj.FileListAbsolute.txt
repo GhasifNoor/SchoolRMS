@@ -1,0 +1,12 @@
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\bin\Debug\net48\SchoolRMS.exe.config
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\bin\Debug\net48\SchoolRMS.exe
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\bin\Debug\net48\SchoolRMS.pdb
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\bin\Debug\net48\System.Data.SqlClient.dll
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.csproj.AssemblyReference.cache
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.AssemblyInfoInputs.cache
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.AssemblyInfo.cs
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.csproj.CoreCompileInputs.cache
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.csproj.Up2Date
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.exe
+C:\Users\Ghasif Noor\Desktop\SchoolRMS\SchoolRMS\obj\Debug\net48\SchoolRMS.pdb
